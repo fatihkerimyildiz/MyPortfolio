@@ -8,7 +8,7 @@
         @foreach ( var item in Model)
         {
             <li>
-                <div class="progress percent @item.Value"><span>@item.Value%</span></div>
+                <div class="progress" style="width:@(item.Value)%"><span>@item.Value%</span></div>
                 <strong>@item.Title</strong>
             </li>
         }
